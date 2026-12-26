@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  },
+  "description": "Atomic multi-stall split payments on Stellar with verifiable receipts",
+  "name": "orbit-receipt",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "receipt": "node src/receipt.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "payments",
+    "receipt",
+    "hackathon"
+  ]
+}
